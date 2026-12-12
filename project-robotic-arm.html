@@ -25,7 +25,7 @@
         </div>
         <div class="facts">
           <div><span>Timeline</span><b>October 2026 &ndash; Present</b></div>
-          <div><span>Tools</span><b>Onshape, Arduino, FDM 3D printing</b></div>
+          <div><span>Tools</span><b>Onshape, KiCad, Arduino Uno R3, TMC2209</b></div>
           <div><span>Actuation</span><b>Five stepper-driven axes</b></div>
         </div>
 
@@ -78,7 +78,7 @@
 
             <h2>Electronics &amp; control</h2>
             <h3>Motor control architecture</h3>
-            <p>The planned electronics architecture uses five NEMA 17 stepper motors, TMC2209 stepper drivers, and an Arduino Uno R3. Each motor is intended to operate as an independently controlled axis. Individual subsystem development is underway; complete five-motor integration is still in progress.</p>
+            <p>The electronics architecture uses five NEMA 17 stepper motors, TMC2209 stepper drivers, and an Arduino Uno R3. To replace loose breadboard wiring, I designed a custom five-driver CNC shield in KiCad that mates directly onto the Arduino and houses all five TMC2209 drivers.</p>
 
             <h3>System integration</h3>
             <p>I used Cirkit Designer to develop and visualize the electronics layout before physical assembly, connecting the mechanical design with the planned motor-control architecture.</p>
